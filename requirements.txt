@@ -1,0 +1,19 @@
+# Google Play + NLP stack (from sentiment_analysis.ipynb)
+google-play-scraper>=1.2.0
+vaderSentiment>=3.3.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+numpy>=1.24.0,<2
+# Hugging Face: transformers 5.x needs torch>=2.4; Intel macOS pip often only has torch≤2.2 — use 4.x
+torch>=2.0.0,<2.3
+transformers>=4.40.0,<5
+nltk>=3.8.0
+tabulate>=0.9.0
+textblob>=0.17.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+scikit-learn>=1.3.0
+gensim>=4.3.0
+# run the notebook locally
+jupyter>=1.0.0
+ipykernel>=6.25.0

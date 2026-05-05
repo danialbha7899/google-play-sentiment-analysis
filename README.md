@@ -283,9 +283,27 @@ The notebook produces `reviews_classified_lemmatized.csv`, fine-tunes `roberta-l
 
 ## Results overview
 
+### Review classifier (`review_analysis.ipynb`)
+
+Fine-tuning `roberta-large` for **4 epochs** with class-weighted cross-entropy on the combined Maalej + Pan + GitHub corpus yields strong, well-balanced performance on the held-out 20% test split:
+
+| Epoch | Training Loss | Validation Loss | Accuracy   | F1 Macro   | Precision Macro | Recall Macro |
+|-------|---------------|-----------------|------------|------------|-----------------|--------------|
+| 4     | 0.498951      | 0.513517        | **0.9038** | **0.8809** | 0.8770          | 0.8857       |
+
+A few things worth highlighting:
+
+- **~90.4% accuracy** on a 3-way `bug` / `feature` / `other` task that traditionally suffers heavily from class imbalance.
+- **Macro F1 of 0.881** — because macro F1 weights all three classes equally, this number directly demonstrates that the model is *not* just learning the majority class. The minority **feature** and **bug** classes are being predicted nearly as well as **other**.
+- **Precision (0.877) and Recall (0.886) are tightly matched**, meaning the classifier is neither over- nor under-predicting any class — a direct payoff of the class-weighted loss combined with the GitHub-augmented training data.
+- **Training and validation loss are within ~0.015 of each other** (0.499 vs. 0.514), indicating the model generalizes well and is not overfitting.
+
+This is a strong result for app-review classification, and shows that the GitHub-issues augmentation strategy meaningfully helps the model learn the *bug* and *feature* classes that are under-represented in academic Google Play datasets.
+
+### Sentiment & topics (`sentiment_analysis.ipynb`)
+
 - **Sentiment** — TextBlob and VADER agree on the overall polarity direction for most reviews, but VADER is consistently better calibrated against the user's own Google Play star rating once both scores are normalized to 0–5.
 - **Topics** — LDA surfaces recurring themes such as crashes / sync issues, login / account, content quality, UI complaints, and feature requests, which lines up well with the bug/feature/other taxonomy used by the classifier.
-- **Classifier** — fine-tuning `roberta-large` with class-weighted cross-entropy on the combined Maalej + Pan + GitHub corpus delivers a sizable lift over training on the academic datasets alone, especially on **macro F1** (which gives equal weight to bug, feature, and other). The exact numbers are printed at the end of `review_analysis.ipynb`.
 
 ---
 

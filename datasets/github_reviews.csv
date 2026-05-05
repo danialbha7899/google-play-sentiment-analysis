@@ -1,0 +1,666 @@
+text,label
+Redis caching layer Integrate Redis for caching user sessions and frequently accessed data. Implement cache invalidation.,feature
+词语记忆优化 记忆词语的逻辑需要优化下。当前是将2个词语组合为一个，需要调整为至少2个词语组合为一个，如果组合后的长度<=3，那么需要将第三个词语组合在一起。,feature
+"Feature request: Sensor Info Hi, Is it possible to make the buttons show sensor info, like temperature instead of being a button?",feature
+[fetch-error] newrelic Automated report: fetch failures were detected for service `newrelic`.,bug
+[ Feature Request ] Clear caches Clear caches(~/Library/Caches)(not tmp),feature
+Feature Request: latex request Can we render the latex math equations? (if the performance cost is tolerable.),feature
+Email service integration Integrate email service provider for sending verification and password reset emails.,feature
+Feature request Please add this feature.,feature
+feature request: nix build! I already did this lol. I'll create a pull request for it and you can do what you will with it.,feature
+Sidebar balances not updating with transactions,bug
+Make taps more responsive Mobile delays clicks to account for double-tap zooming ... is there a way to remove this delay and make the taps immediate?,bug
+[FEATURE REQUEST] Feature ### Feature requested can you add some cyber security related icons like for cyber security tools,feature
+Feature request This is a test feature request,feature
+[fetch-error] circleci Automated report: fetch failures were detected for service `circleci`.,bug
+[fetch-error] workos Automated report: fetch failures were detected for service `workos`.,bug
+IDEモードの画面で、1つ目のターミナルに何も表示されない 初期で自動で1つ開くターミナルの挙動がおかしい。,bug
+test_ 2026-04-29T00:01:49Z just for MCT,bug
+[fetch-error] dropbox Automated report: fetch failures were detected for service `dropbox`.,bug
+[fetch-error] tailscale Automated report: fetch failures were detected for service `tailscale`.,bug
+[fetch-error] axiom Automated report: fetch failures were detected for service `axiom`.,bug
+terminal error Sometimes the terminal just disappears randomly and then shows up again.,bug
+"Feature Request Add Image Downloading Capablitiy from Instagram , Twitter etc",feature
+Options to resize the video player size,feature
+[Feature request] 目前只支持SSH，后续能否支持能否支持窗口和设备状态监控？,feature
+Feature request: Zone Support It would be Great to be able to distinguish between different zones via Home Assistant.,feature
+[enhancement][medium] 增量审查时自动标签推荐应考虑PR整体意图，避免误打bug标签 当前在PR审查中的自动标签应用功能有点鸡肋，在同一PR的后续增量提交后，如果这个提交是对PR的修复，标签应用就会打上“Bug”标签，让人以为这个PR是修复类，但很大概率是新功能类。建议改进一下,feature
+"[feature-request] Darkmode Darkmode would be nice, I currently don't see any preference for dark mode in the game. Light mode can be blinding at night.",feature
+[fetch-error] postmark Automated report: fetch failures were detected for service `postmark`.,bug
+"Hot-key support Hotkeys for clearing board, toggling compact/normal mode, exiting client, and other meaningful actions.",feature
+[Bug] ファイルツリーにてrenameできない IME（日本語）入力のEnterで送信されていることが原因。 同じく、ファイル作成時のファイル名入力においてもIME確定Enterで送信されていることも確認済み。 横展開が必要。,bug
+[FEATURE REQUEST] - Steal Breath ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Steal Breath,feature
+[FEATURE REQUEST] - Ch’tard dance ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Ch’tard dance,feature
+Email verification system Create email verification flow with unique token. Add POST /auth/verify endpoint to confirm email addresses.,feature
+[fetch-error] grafana Automated report: fetch failures were detected for service `grafana`.,bug
+[fetch-error] elastic Automated report: fetch failures were detected for service `elastic`.,bug
+Error Events (total) Users (30d) Level: Error Error looping playback: https://taatom.sentry.io/share/issue/c1cecfabb7b1469dbf4274c6a3f9345e/,bug
+"Llama-factory playbook offloads to CPU <img width=""2200"" height=""589"" alt=""Image"" src=""https://github.com/user-attachments/assets/d15c3f55-4a60-4547-8ea3-af14450e0d33"" />",bug
+Feature Request - LaTeX Builds Define an htmlDoc package and a latexDoc package. Alias .#docs to .#htmlDocs. This will allow documentation to be built in LaTeX.,feature
+test_ 2026-04-29T01:41:34Z just for MCT,bug
+User model and repository Create User entity model and repository layer. Implement CRUD operations with proper indexing.,feature
+[FEATURE REQUEST] - Undead Puppeteer ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Undead Puppeteer,feature
+New feature request Can we get blend option like Spotify?,feature
+test_ 2026-04-29T01:01:36Z just for MCT,bug
+[fetch-error] contentful Automated report: fetch failures were detected for service `contentful`.,bug
+Feature request This is a test issue for the feature label automation.,feature
+Feature request Is it possible to add control for the towel heaters using momento II?,feature
+"Feature request: port forward, UDP As https://github.com/airbus-seclab/soxy/issues/9 but for UDP.",feature
+error bug with loading in content,bug
+"Support synonym-based unit conversion When searching for a suitable unit conversion, we need to take unit synonyms into account. E.g. `mm d-1 -> mm` is supported, but `mm d-1 -> kg m-2` is not.",bug
+"Create cron job utilities Create a collection of methods the create, monitor, modify, and delete cron jobs for randomizing sounds",feature
+"[Feature Request] ElevenLabs Hi, I use ElevenLabs speech pipeline for my agents. It'd be great to see my balance in CodexBar!",feature
+Feature Request: --- **Justification:** **Activity Summary:** _This issue was automatically generated by the workflow automation engine._,feature
+window previews don't appear when launching until view refresh/desktop switching,bug
+[Feature Request] ### What should we add/change? It will be great if openchamber can be used on IntelliJ idea and other Jetbrain's products ### Extra context (optional) _No response_,feature
+test_ 2026-04-28T23:16:21Z just for MCT,bug
+[FEATURE REQUEST] - Night Terrors ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Night Terrors,feature
+Feature request This is a sample feature request to test the automation robot.,feature
+feature request Is there a android TV version in development?,feature
+Role-based access control Implement RBAC system with roles and permissions. Add middleware for authorization checks.,feature
+"Pawn promotion causes crash When promoting a pawn to another piece, the game crashes and server shows 500 status codes",bug
+[fetch-error] npm Automated report: fetch failures were detected for service `npm`.,bug
+Error página principal La pagina no corresponde correctamente,bug
+"Some error code definition are overlapped. For example, `PROPERTY_NOT_FOUND` overlaps with `ERR_SCHEMA_MISMATCH`",bug
+[fetch-error] claude Automated report: fetch failures were detected for service `claude`.,bug
+[fetch-error] miro Automated report: fetch failures were detected for service `miro`.,bug
+Upload profile avatar Add POST /api/profile/avatar endpoint supporting multipart form-data for image upload. Validate file type and size.,feature
+camera hotspot crashes on A7ii,bug
+"Feature request Make octo agent for opencode, please.",feature
+test_ 2026-04-28T23:51:22Z just for MCT,bug
+[fetch-error] buildkite Automated report: fetch failures were detected for service `buildkite`.,bug
+Agent build failure The nightly build failed with no active issue. Error: ``` No mutation candidates are available. ```,bug
+Only empty folders can be downloaded. As the title suggests....,bug
+add skill evaluation https://agentskills.io/skill-creation/evaluating-skills,feature
+Feature Request: Kerbol Universal Time I can't for the life of me find a readout for a ut epoch timestamp. I have to open up the alarms panel to get the readout in a second based timestamp.,feature
+web scrobbler no longer scrobbles audio from archive.org Scrobbling with music on archive.org doesn't work anymore. It used to do that. yeah,bug
+test_ 2026-04-28T23:31:21Z just for MCT,bug
+Define Player Class Game Contents 서버에서 사용할 Player 클래스를 정의한다.,feature
+[fetch-error] clerk Automated report: fetch failures were detected for service `clerk`.,bug
+"Feature request: Set header Please can you add the ability to set the request header(s)? In my case, I want to set Accept-Language Thanks in anticipation",feature
+[Feature Request] A toggle setting to the timer to be visible on the panel next to the icon would be awesome,feature
+"Feature request: TAB complete Is it possible to get TAB complete, like in the terminal? It'd make running scripts and stuff from Command Runner a bit more convenient :)",feature
+SafePhone feature request Submitted from SafePhone (app): the breaks widget doesn't update regularly when not on a break and doesn't indicate the correct number of breaks,feature
+Crash screen doesn't scale Presumably because it doesn't import the scaling funcs from constants,bug
+"Dots are not allowed in the smd base name `$sequence ""ShannonCaldwell_v1.2"" ""anims/ShannonCaldwell_v.12"" fps 10` ❌ `$sequence ""ShannonCaldwell_v1.2"" ""anims/ShannonCaldwell_v12"" fps 10` ✅",bug
+[FEATURE REQUEST] - Edo dance ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Edo dance,feature
+backend：SSOのcallbackがoryzae.vercel.appになっている oryzae-client.vercel.appになるべき。,bug
+[fetch-error] mux Automated report: fetch failures were detected for service `mux`.,bug
+Integrate the IoT to the live page securely Securely add the Iot lux sensor output to the db and fetch the db to show on the map,feature
+Fix multi-model speaking on frontend Assign different colors to the different turns.,bug
+Feature Request: Publish Windows binaries It would be helpful if you released compiled Windows binaries as well.,feature
+Feature request This is a test issue for automation.,feature
+[Bug] win系统安装报错 ==> Phase 6: Installing skills and setting up workspace Copy-Item : 找不到路径“D:\ClaudeTest\src\skills\metaskill\SKILL.md”，因为该路径不存在,bug
+[fetch-error] heroku Automated report: fetch failures were detected for service `heroku`.,bug
+Logout functionality Implement POST /auth/logout endpoint to invalidate refresh tokens and clear authentication session.,feature
+API rate limiting Implement rate limiting middleware for all API endpoints. Use sliding window algorithm with configurable limits.,feature
+"[Feature request] Organisation des ""news"" Est-il possible d'organiser les ""news"" de manière anté-chronologique ? A quoi correspond le champ ""Change the date od the news"" ?",feature
+Error Events (total) Users (30d) Level: Error [StartupDiagnostics] Warnings: https://taatom.sentry.io/share/issue/7061c7ed2c6748a5b93d9f8bfa2e5598/,bug
+"Add security skills directory Create skills/security/ with SKILL.md, stride-threat-model-template.md, owasp-checklist.md, vulnerability-report-template.md, and dependency-audit-template.md.",feature
+[Feature request] add spacebar heating,feature
+[fetch-error] cloudflare Automated report: fetch failures were detected for service `cloudflare`.,bug
+test_ 2026-04-28T23:01:22Z just for MCT,bug
+Search functionality Add search endpoint for users and resources. Implement full-text search with filters.,feature
+[FEATURE REQUEST] - Hum ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Hum,feature
+API versioning Implement API versioning strategy. Support multiple API versions for backward compatibility.,feature
+"[Feature request] OTP support Hello, could you please add the support for OTP? Thanks!",feature
+"Add American Truck Simulator data The AP was designed with dual compatibility in mind. I will need to fork this repo, gather the data for ATS, and re-run my couple of scripts. Shouldn't be too hard!",feature
+[fetch-error] atlassian Automated report: fetch failures were detected for service `atlassian`.,bug
+test_ 2026-04-29T00:36:23Z just for MCT,bug
+"[Feature Request] Service activation stats As per title. Was a feature in Corpstats2, would be nice to have that here as well, now that Corpstats2 is officially discontinued.",feature
+"SPAdes error ### Description of the bug When running nf-test for the `profile test`, we run into errors with spades. Atm, I am testing to use `--only-assembler` and see if the error persists. (#111 )",bug
+[fetch-error] resend Automated report: fetch failures were detected for service `resend`.,bug
+:bug: Bug Bashing (2/2) A collection of bugs to fix for this week's sprint.,bug
+[feature request] compat with backpack mods like sophisticated backpacks and travelers backpack so we can place more blocks that cant fit into our inventory,feature
+Implement an initial prototype of the Wordle GUI The initial prototype needs to: - Create the JFrame and set its title - Allow the JFrame to be closed,feature
+Feature request Test issue for feature label automation,feature
+Error Events (total) Users (30d) Level: Error [StartupDiagnostics] Warnings: https://taatom.sentry.io/share/issue/64d7376f6e3a4c2889c53bc5f7f0da6f/,bug
+[fetch-error] segment Automated report: fetch failures were detected for service `segment`.,bug
+"Crash when disconnected Everytime I press back then disconnect, the app crashes, android 4.2.2.",bug
+Global error handling Implement centralized error handling middleware. Return consistent error responses with proper status codes.,bug
+"Feature Request: Class color option Can you please add the option to set resource bars to class color no matter what spec, form or stance you are in?",feature
+login-registro-user Creación principal de las funcionalidades principales de login y registro de usuario usando fortify y mailtramp,feature
+[FEATURE REQUEST] - Searing Lash ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Searing Lash,feature
+Emulator Crash Detection ### Description Detect if an emulator crashes after launch. ### Goals - Monitor process - Detect early exit - Show error feedback,bug
+"[Feature request] Support GitLab merge requests Hi, thanks for making rung, please consider supporting GitLab merge requests.",feature
+Fix login error This issue is labeled as 'bug' to confirm it remains open and is not auto-closed.,bug
+Crash on empty users iterable filter_users() should not raise on empty input.,bug
+test_ 2026-04-28T23:06:20Z just for MCT,bug
+Ideas & Feature request Kindly add your ideas and requests in here. Thank you in advance for your feedback,feature
+[FEATURE REQUEST] - Wicked Barb ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Wicked Barb,feature
+[FEATURE REQUEST] - Guardian’s service ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Guardian’s service,feature
+"Feature request: Stempeluhr Hallo! Eine Ein- und Ausstempel Funktion, kombiniert mit einem responsive design, wäre für uns die Kirsche auf der Sahnetorte.",feature
+"Fuzzer timeout, crasher 86e7 Repro: ``` bazel test -c opt //xls/fuzzer:run_crasher_test_2026-04-07_86e7 ``` Error message: ``` out of memory ```",bug
+[fetch-error] tinybird Automated report: fetch failures were detected for service `tinybird`.,bug
+CSV Roster Import error when importing with comma and also with semicolon,bug
+Feature request Hello! It would be nice if you could add Mac OS calendar app opening on double tap to date in calendar section.,feature
+Feature request This is a test feature request for automation testing,feature
+[Feature Request] It would be great to have a sort of props panel in the Email Preview page where you can play with prop values and see how they render realtime.,feature
+test_ 2026-04-28T23:46:26Z just for MCT,bug
+[fetch-error] supabase Automated report: fetch failures were detected for service `supabase`.,bug
+[FEATURE REQUEST] - Ravenous ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Ravenous --> potentially a script,feature
+Nightly build failure — 2026-04-29 The nightly agent build failed. Check the [workflow run](https://github.com/trevorstenson/crowd-agent/actions/runs/25085714565) for details.,bug
+"feat(deploy): create DEPLOY.md contract (env vars, ports, volumes, secrets) Phase 2.3 — Single file in POPS describing what the host needs to provide. mu-deploy reads this to configure the server.",feature
+関数ブロック内での構造展開（後置~）は削除 タイトル通り、関数ブロック内での構造展開（後置~）は削除になります。 よろしくお願いします。,feature
+[fetch-error] stripe Automated report: fetch failures were detected for service `stripe`.,bug
+Input sanitization Implement input sanitization to prevent XSS and injection attacks. Sanitize all user inputs.,feature
+[Feature Request] Incognito Mode Shortcut in the press book menu for the patch https://github.com/Craftwork2720/koreader-patches,feature
+[Feature Request] ### New feature description 希望能获取QQ音乐网站那种，流派，语言，专辑艺术家还有版权标签信息，如果能做到，将会是全世界最好，最无敌的存在，别的软件总是不完美，希望作者大大能考虑研究下，非常感谢！10000分的app ### Screenshots or ScreenCAP _No response_,feature
+[FEATURE REQUEST] - Crystallize Thread ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Crystallize Thread,feature
+[fetch-error] dashdoc Automated report: fetch failures were detected for service `dashdoc`.,bug
+[FEATURE REQUEST] - Bear mark ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Bear mark,feature
+"feat(deploy): auto-deploy on merge via self-hosted runner Phase 3.1 — After image publish, self-hosted runner (now in mu-deploy) does docker compose pull && up -d. Add deploy_enabled pause flag.",feature
+Feature Request # Client Feedback Form Add page/section on website where clients can go after all work is complete to give rating/feedback.,feature
+Feature request This is a test issue for feature label.,feature
+[Feature Request] Spotify Plugin. Search for Music on Spotify and play it with the Spotify Program.,feature
+Feature request: Pin favorite station Pin your favourite station for future play without finding the station first by scrolling or searching by its name.,feature
+"[Feature Request] Modpack Links MCSR Ranked has these links that you can put into prism and you get the whole modpack, if that was added it would be pretty sick",feature
+"feature request Here you can send your request for adding a new feature, I will review it and possibly add the feature you suggested.",feature
+"dashboard: show available workers I want to make the ""free/available workers"" visible in dashboard. Can you propose the best place in dashboard to show it?",feature
+Gpolojiy crash report https://discord.com/channels/410392606691033088/410392735967739904/1490065146012504298,bug
+Feature request would be nice to have a codex version of the vs code extension,feature
+Login error Testing automation for bug issue,bug
+Login error This is a sample bug issue for testing the automation bot.,bug
+"New Feature Request: History Sometimes you're working with a lot of colors, it would be nice to be able to fetch old colors that you've found",feature
+[fetch-error] zoho Automated report: fetch failures were detected for service `zoho`.,bug
+JWT utility service Create utility service for JWT token generation validation and claims extraction.,feature
+"Feature Request: add languages I can help you with the French language, thank you",feature
+"GlazeImportToolPage sensitivity sliders should be entry-scoped Right now they are global. Changing the slider for a subsequent record, causes redetection of all other previously adjusted OCR regions.",bug
+I got an issue nawawala piso ko,bug
+[Feature request] Disable suggested posts. Instagram started forcing posts from accounts you don't follow. Is there a way to disable that?,feature
+Feature request Thanks for this awesome Comp. is it posible to add side chain filters? and side chain key input (external)?,feature
+Feature Request Add case-insensitive search to Trie,feature
+Feature Request: Rotorquant please consider adding support for rotorquantization - https://github.com/scrya-com/rotorquant,feature
+"[Feature Request] Apple Pencil Support Apple Pencil support for ebooks to allow page flipping (double tap for next page, squeeze for previous page)",feature
+"Feature Request: TTS and PMS Hi, Are there any plans to support TTS and PMS interfaces as well? Documentation: https://info.ntak.hu/szoftvergyartok#jegykezelo-szoftverek",feature
+[fetch-error] mongodb Automated report: fetch failures were detected for service `mongodb`.,bug
+[FEATURE REQUEST] - Deliberate Assault ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Deliberate Assault,feature
+test_ 2026-04-29T00:31:28Z just for MCT,bug
+🚨 Nightly Build Failed: 2026-04-29 The nightly scheduled build failed. Please check the logs here: https://github.com/microsoft/ox-tools/actions/runs/25084922979,bug
+"log_file_path not found It appears that ``` log_file_path = os.getenv('LOG_FILE_PATH') ``` in `main.py` is called before any `load_env()` call, so it results in an error",bug
+[fetch-error] digitalocean Automated report: fetch failures were detected for service `digitalocean`.,bug
+[FEATURE REQUEST] - Corrosive Fluid ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Corrosive Fluid,feature
+Feature request Gruppieren von Layern Gruppieren von Objects Gruppieren von Tiles aus übersichtsgründen und gutem arbeitsworkflow,feature
+test_ 2026-04-28T23:36:23Z just for MCT,bug
+266856203 mcFc9C3BCcvPxOMNBaHTvWcGkc5D1Z705MOT5MBxdoq,bug
+"Feature Request: GUI Hi! If possible, could you integrate GUI? Nice project btw.",feature
+[Feature request] Enable text selection It would be useful to be able to select text in posts to copy and paste it into a translator.,feature
+[fetch-error] proton Automated report: fetch failures were detected for service `proton`.,bug
+Hard to change activities Teachers are afraid to modify the program since they think they might break it. Move the list of activities out of the python file into a dedicated `activities.json` file.,feature
+[fetch-error] slack Automated report: fetch failures were detected for service `slack`.,bug
+Feature request This is a test feature request issue,feature
+Feature request Multiuser support would be a nice adition.,feature
+[fetch-error] docusign Automated report: fetch failures were detected for service `docusign`.,bug
+[Feature request] Spacebar heating,feature
+Feature request: History I created my account just for this. please add a history for the exercises :),feature
+Remove 0 sum groupings This makes it too easy,bug
+SafePhone feature request Submitted from SafePhone (app): change the domain rules category name to block websites,feature
+"Feature Request: Bear Just trying to show support for a bear to be added. Lazy, sitts mostly cutie patootie.",feature
+Feature request Add dark mode support to the website,feature
+test_ 2026-04-28T23:11:25Z just for MCT,bug
+reconfigure dockerfile image is broken when fresh login,bug
+"onDragStart crash <img width=""574"" height=""58"" alt=""Image"" src=""https://github.com/user-attachments/assets/d6204425-8f6a-436a-b7b6-df2132303054"" />",bug
+Feature request This is a test issue with a feature label to trigger the automated response.,feature
+[fetch-error] temporal Automated report: fetch failures were detected for service `temporal`.,bug
+[Feature Request] Add NotificationList module,feature
+Game crashes when launch https://mclo.gs/051IBgc Chatgpt says the loader is to blame haha,bug
+"Request Feature Share game ROMs via a server to quickly connect netplay During multiplayer sessions, if other players do not have the game ROM, legally licensed game ROMs can be shared via the server.",feature
+[FEATURE REQUEST] - Shadowed Claws ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Shadowed Claws,feature
+[fetch-error] alchemy Automated report: fetch failures were detected for service `alchemy`.,bug
+Feature request Please add more languages to the UI.,feature
+test_ 2026-04-29T00:56:21Z just for MCT,bug
+feature request Would if be possible to make a similar tool for the everdrive gba pro. or add everdrive gba pro support to this tool. please and thank you. :),feature
+[fetch-error] python Automated report: fetch failures were detected for service `python`.,bug
+K **Description** <!--Tell us about the bug. What went wrong? How can we reproduce it? What should the correct behavior be? --> **Version** <!--What version are you using? e.g. `cosign version`... -->,bug
+test_ 2026-04-29T01:26:24Z just for MCT,bug
+"[Login/Register] Password field has no show/hide toggle Password fields offer no way to reveal what is typed. Users cannot verify their input, which increases frustration on failed attempts.",feature
+[FEATURE REQUEST] - Liberation ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Liberation,feature
+Password hashing service Implement bcrypt password hashing service with configurable salt rounds.,feature
+Session management Create session tracking system. Add endpoints to view active sessions and revoke specific sessions.,feature
+"Card selection is broken. A soon the view mode is changed for table, gallery, other, the card selection is not working anymore. This has been broken in a recent change.",bug
+User profile retrieval Create GET /api/profile endpoint to fetch authenticated user's profile information including name email and avatar.,feature
+[fetch-error] replicate Automated report: fetch failures were detected for service `replicate`.,bug
+"[Feature Request] don't have state as the location, use grid square, you're limiting it to just the US otherwise....",feature
+BIC - Sidescreen Crash [crashed Player.log](https://github.com/user-attachments/files/27033451/crashed.Player.log),bug
+[fetch-error] dashlane Automated report: fetch failures were detected for service `dashlane`.,bug
+[fetch-error] groq Automated report: fetch failures were detected for service `groq`.,bug
+U **Description** <!--What needs to be improved? What should be done? Has there been any related work before? Any relevant links or material? -->,feature
+Tests Tests **Priority:** high **Environment:** N/A **URL/Route:** http://N/A **Plugin:** N/A **Reporter:** X,bug
+Kantolin two archer crash https://discord.com/channels/410392606691033088/410392735967739904/1492421955884679311,bug
+(Feature request) adding tv channels Any plans on adding live channels?,feature
+Feature Request We're working on enhancing this tool. What features would you like to see in future versions?,feature
+"[Feature Request] Pindigo Integration > tuttiweb1 — Yesterday at 10:33 PM It would be great to have scores submitted to Pindigo, maybe only if it is the highest yet achieved.",feature
+test_ 2026-04-29T01:06:20Z just for MCT,bug
+[fetch-error] manageengine Automated report: fetch failures were detected for service `manageengine`.,bug
+Feature request Hi thanks and congrats Need the possibility to customize the range of displayed hours. For instance day begins at 8:00 and finishes at 18:00 Thanks,feature
+"Colmap crash ## Description Colmap crash after 82% ## Error { ""code"": ""generation_failed"", ""message"": ""[Errno 2] No such file or directory: 'log/colmap-20260312-125428-7ddd5cd3.log'"" }",bug
+[fetch-error] zoom Automated report: fetch failures were detected for service `zoom`.,bug
+Kantolin MP crash (V384) https://discord.com/channels/410392606691033088/410392735967739904/1488004049054990529,bug
+[fetch-error] brex Automated report: fetch failures were detected for service `brex`.,bug
+"Increase Agent 1 Response Times Responces should be quick between qs and as , since its only an intake agent",bug
+Feature Request: Voice Can it include TTS as in https://github.com/nvaccess/nvda/ ?,feature
+Temperature LEDs Not Turning Off Fix code so that LEDs for beak and tail of finch turns off after temperature message is done.,bug
+"[Feature Request] PostgreSQL support Hello, any chance to have a support of other database than Sqlite ? Postgresql would be nice :) Thanks !",feature
+[fix] Add Return statement to sintatic analyser,bug
+"Define Room Class Room 클래스와, Room Manager를 정의한다.",feature
+"Feature request can you please add the ""duration"" entity to Smart Irrigation Control in the openhab integration this setting was possible thank you",feature
+[Feature Request]: Copy Feature for Surahs & Adhkar Adding a feature that allow user to copy text from Adkhar and Surahs would be a nice and practical addition.,feature
+[fetch-error] linear Automated report: fetch failures were detected for service `linear`.,bug
+"Repair the alignment <img width=""311"" height=""80"" alt=""Image"" src=""https://github.com/user-attachments/assets/864e1079-9028-4933-bbfe-6e666af5aad1"" />",bug
+Feature Request Would like to track the overall utilization of the site as adoption increases.,feature
+Feature request: Timestamp output Thanks for the docker image. I think it would be useful if the log/output could be timestamped in some way. Thanks.,feature
+[fetch-error] prisma Automated report: fetch failures were detected for service `prisma`.,bug
+[fetch-error] yousign Automated report: fetch failures were detected for service `yousign`.,bug
+test_ 2026-04-28T22:56:23Z just for MCT,bug
+Feature request: quick note access. Is it possible to add an option for quick access to notes via the power button or a long press of some other button?,feature
+"🔗 404 Error ### URL docs.sentry.io/integrations/pagerduty/ ### Additional Info This docs page, which is linked to from https://sentry.io/integrations/pagerduty/, is a 404.",bug
+"[Feature Request] Shazam Integration A way to listen to game audio, send it over to Shazam and tell us what song might be playing in an instance.",feature
+feature request can you add chittagong stock exchange (cse) to the apis too.,feature
+[fetch-error] n8n Automated report: fetch failures were detected for service `n8n`.,bug
+test_ 2026-04-29T01:51:18Z just for MCT,bug
+OAuth Facebook login Add Facebook OAuth integration as alternative login method. Handle user data mapping and account linking.,feature
+fuzz: crash in handshake (3cec278) Nightly fuzz run crashed. See run: https://github.com/AevumBond/AevumBond/actions/runs/24990025599,bug
+"Feature Request - Youtube Youtube playlists, maybe?",feature
+Support gperftools format directly,feature
+Better service errors Prompt for missing dependencies,bug
+"Error en página principal ""La página no carga correctamente""",bug
+chore: 不要ファイル整理と .gitignore 追加 ## 概要 リポジトリ内に追跡対象外であるべきファイルが残っているため整理する。 ## やること - `backend/bin/` (Eclipse 系コンパイル出力) を `backend/.gitignore` に追加 - `frontend/src/vite-env.d 2.ts` (macOS 由来の重複ファイル) を削除,feature
+[FEAT] 인증 구현 ### 📄 이슈 내용 (기능 요약) 인증 구현 ### 📝 상세 내용 및 요구사항 _No response_ ### ✅ 체크리스트 (구현할 내용) - [ ] redis에 화이트 refresh 토큰 저장 - [ ] 인증 로직 구현 ### 📍 레퍼런스 _No response_,feature
+[Feature Request] Dart SDK I'm wondering is it possible and feasible?,feature
+[fetch-error] fastly Automated report: fetch failures were detected for service `fastly`.,bug
+Feature request This is a test feature request.,feature
+[Feature Request] PKGBUILD? Providing a package would prevent pacman from breaking my install after every update,feature
+[feature request]JABcode support JABcode is a colorful 2d barcode [source code](https://github.com/jabcode/jabcode). please decide adding support for encoding and decoding too.,feature
+WebSocket notifications Implement WebSocket support for real-time notifications. Handle connection lifecycle and authentication.,feature
+fuzz: crash in handshake (3cec278) Nightly fuzz run crashed. See run: https://github.com/AevumBond/AevumBond/actions/runs/24926142785,bug
+Feature request: Audio cleanup See https://www.makeuseof.com/what-ffmpeg-can-do-that-most-people-pay-for/,feature
+test_ 2026-04-29T00:26:24Z just for MCT,bug
+HenryDP crash report. https://discord.com/channels/410392606691033088/410392735967739904/1490499694680473792,bug
+[fetch-error] harvest Automated report: fetch failures were detected for service `harvest`.,bug
+User registration API Create POST /auth/register endpoint for new user signup. Validate email format and password strength. Send verification email.,feature
+[Feature request] ICAP integration It would be nice to have an ICAP integration for antivirus and DLP scan before the file is available to download.,feature
+Fix login error Users are experiencing login errors when trying to access the application.,bug
+[Feature Request] Add themes Add themes. Like people can add there own themes or you guys make ones etc. I want a transparent one to match my desktop. (I use windhawk),feature
+Account lockout policy Implement account lockout after multiple failed login attempts. Add cooldown period and unlock mechanism.,feature
+Differentiate wall time vs cpu time,feature
+[Feature Request] X-Ray support **Describe the feature you'd like** Allow usage of the X-Ray plugin in the reader,feature
+Add health checks - 20260428180003 Auto-generated improvement task. Generated: 2026-04-28T18:00:03.663572,feature
+[FEATURE REQUEST] - Two-Dimensional ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Two-Dimensional,feature
+Request validation middleware Add comprehensive input validation for all endpoints. Use data classes for request body validation.,feature
+[fetch-error] notion Automated report: fetch failures were detected for service `notion`.,bug
+"UI Enhanch + Feature Request <img width=""1919"" height=""1017"" alt=""Image"" src=""https://github.com/user-attachments/assets/40df31a4-5d3f-4aa9-9083-6732bbac3aa7"" />",feature
+Error en pagina principal La pagina no carga correctamente,bug
+expected syntax error ``` IF is_abc( )= abap_true. ENDIF. DATA(lv)= ( 1 + 2 ). ``` expected syntax error..,bug
+Feature request This is a test feature request issue.,feature
+[FEATURE REQUEST] - Pattern Bleed ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Pattern Bleed,feature
+[fetch-error] mailgun Automated report: fetch failures were detected for service `mailgun`.,bug
+feature request Can forkGram support plug-in functions? Just like Exteragram.,feature
+Feature request Ai based zod schema generator with direct support for integration,feature
+OAuth Google integration Integrate Google OAuth 2.0 for social login. Create callback endpoint and handle token exchange.,feature
+Hide unused login option Todo: HIde unused Plex login if only Jellyfin is setup and vice versa,feature
+Feature Request: Video/Animation Background Let applications play a video as a background.,feature
+[fetch-error] twilio Automated report: fetch failures were detected for service `twilio`.,bug
+[fetch-error] github Automated report: fetch failures were detected for service `github`.,bug
+[Feature Request] Multi-Device Support,feature
+🐛 Test This si sbroke. **Species:** 🐛 Unknown **Priority:** medium **Environment:** N/A **URL/Route:** http://N/A **Plugin:** N/A **Reporter:** X,bug
+[fetch-error] neon Automated report: fetch failures were detected for service `neon`.,bug
+"Feature Request To download Python libraries, add Termux Terminal or Pip Install Manager And add Search to the Code Editor",feature
+Get_MultipleEntityTypes_Tests_2,bug
+Password policy enforcement Add password complexity requirements. Enforce minimum length special characters and expiration.,feature
+test_ 2026-04-29T01:21:22Z just for MCT,bug
+Feature Request Intellichem Would it be possible to add entities for intellichem ORP and PH data ?,feature
+[fetch-error] mastodon Automated report: fetch failures were detected for service `mastodon`.,bug
+Feature request Could u add the option to keep the files in the place you added from e.g. like E drive. Instead of when u add a file to mokuro reader it makes a copy in app data on C drive.,feature
+"Feature Request Add functionality to say hello world in multiple languages based on user input, and allow user to respond to initial ""hello world"" message @yusuffatima",feature
+CRASH [2026-04-24-4.log.gz](https://github.com/user-attachments/files/27039554/2026-04-24-4.log.gz),bug
+Admin Dashboard Admin dashboard with links to all editable pages.,feature
+Feature request: introduce --style=flat,feature
+fuzz: crash in handshake (b586d9c) Nightly fuzz run crashed. See run: https://github.com/AevumBond/AevumBond/actions/runs/24827051317,bug
+[fetch-error] bitwarden Automated report: fetch failures were detected for service `bitwarden`.,bug
+Error en login un error al iniciar sesion,bug
+"[Feature Request] I hope that when adding a custom service provider, the model list can be automatically retrieved.",feature
+[规范]main_window.py长度过长 此文件长度目前严重超过1500行的规范，不利于维护，需进行拆分。,feature
+"Fix login error This issue is labeled 'bug' and should remain open, as the workflow only closes 'completed' or 'wontfix' issues.",bug
+Feature request: Dynamic column width Some fields are truncated even when the terminal window should be wide enough.,feature
+[fetch-error] mistral Automated report: fetch failures were detected for service `mistral`.,bug
+"Create Dashboard Create a dashboard to create, edit, and delete sounds and shuffle jobs",feature
+:bug: Bug Bashing (1/2) A collection of bugs to fix for this week's sprint.,bug
+Feature request In dm section after long pressing a chat there should be an option to mark as read.,feature
+[fetch-error] planetscale Automated report: fetch failures were detected for service `planetscale`.,bug
+API response pagination Implement cursor-based pagination for list endpoints. Include metadata for total count and navigation.,feature
+[로컬 환경 QA] QA 대응 ## Description 로컬 환경에 대한 QA 대응 ## Todos - [ ] **QA 대응**: 로컬 환경에서 발생한 오류를 개서,bug
+[FEATURE REQUEST] - Stolen Vitality ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Stolen Vitality,feature
+mr2s-module을 사용하도록 ## 기능 요구 사항 - 코드로 짜여져있는 로직을 mr2s-module을 사용하도록 구현,feature
+"App crashes on startup When I run `npm start`, the process exits with code 1 and no log.",bug
+"Feature Request: Status API Support for the status API would be great. In *Vifm*, `git status -z .` is used to show the state of files in the repo.",feature
+Admin dashboard API Create admin endpoints for user management. Include user statistics and moderation tools.,feature
+[fetch-error] hubspot Automated report: fetch failures were detected for service `hubspot`.,bug
+Thumbnail Feature Request hoping to be able to set each video's thumbnail manually or can upload a photo as the video thumbnail or can choose a frame from the video like choosing live photo covers.,feature
+[FEATURE REQUEST] - Corrupt Thread ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Corrupt Thread,feature
+"[FEATURE REQUEST] Add Grids support Hi, could you please add support for [Grids](https://squidfunk.github.io/mkdocs-material/reference/grids/)? Thank you",feature
+test_ 2026-04-28T22:46:22Z just for MCT,bug
+[fetch-error] nabucasa Automated report: fetch failures were detected for service `nabucasa`.,bug
+최근 내역 관련 API 개발 ## 작업 상세 다음과 같은 API를 개발합니다. - 최근 내역 조회 - 내역 추가 - 내역 삭제 - 내역 카테고리 수정,feature
+feature request Would you create a macro similar to the token disposition one that can change the display name en mass?,feature
+[FEATURE REQUEST] - Grinding Teeth ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Grinding Teeth,feature
+Feature request He make for windows . Please,feature
+"Feature request Great app, couldn't live without it anymore ! I suggest a feature based on: https://apps.apple.com/tt/app/ibi%C3%A8re/id475905823?l=fr-FR&platform=ipad Thanks for considering !",feature
+"[Directory] Current user is selectable in the participant picker A user can pick themselves as a participant when creating a conversation, allowing solo or duplicate-participant chats to be created.",bug
+🐛 New Error This sucks! **Species:** 🐛 Unknown **Priority:** medium **Environment:** N/A **URL/Route:** http://N/A **Plugin:** N/A **Reporter:** X,bug
+"[Feature request] Rename conversation Hi, Would be happy to see an option to rename a conversation",feature
+[FEATURE REQUEST] - Agony ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Agony,feature
+Feature request This is a test feature request issue to verify the automated comment bot.,feature
+Get_Entity_Filter_Tests_b72f02dc-d870-4a2f-8225-6c0720585ad6_#1 Body 1a72c739-dfa5-4c7e-a23d-d3b170b8c26f,bug
+test_ 2026-04-29T00:21:23Z just for MCT,bug
+Bulk operations API Create endpoints for bulk user operations. Support batch create update and delete with proper validation.,feature
+Feature Request **What problem are you solving?** **Describe the solution you'd like** **Additional context**,feature
+Tempフォルダがずっと開かれたままで削除されない 多分これが関連してる。 https://github.com/adamhathcock/sharpcompress/pull/1309,bug
+Docker containerization Create Dockerfile and docker-compose for local development. Include PostgreSQL and Redis services.,feature
+"Feature Request: autoaway Please fork and add an autoaway feature similar to this Hexchat plugin. Unfortunately, this plugin doesn't work with Zoitechat. https://github.com/andreyv/hexchat-autoaway",feature
+CI/CD pipeline setup Setup GitHub Actions workflow for automated testing building and deployment.,feature
+Use defaults when encountering missing entity data instead of throwing,feature
+"Feature Request: Revert to chat Would be great to be able to revert the code and chat to a previous prompt entry. If that already exists, I am on Windows and I don't have that option.",feature
+[Admin] Admin button label is unclear and has no tooltip The Admin button conveys no intent and gives no tooltip explaining that a user must be selected from the directory first before it can be used.,feature
+SafePhone feature request Submitted from SafePhone (app): change domain rules section name to site rules,feature
+[fetch-error] ngrok Automated report: fetch failures were detected for service `ngrok`.,bug
+test_ 2026-04-29T01:16:23Z just for MCT,bug
+Feature request This is a test feature request to test the automated comment bot.,feature
+fuzz: crash in handshake (3cec278) Nightly fuzz run crashed. See run: https://github.com/AevumBond/AevumBond/actions/runs/25047912980,bug
+test_ 2026-04-29T00:16:23Z just for MCT,bug
+[Feature Request] 增加英雄推荐功能？ （1）根据过往战绩/熟练度 （2）counter关系 （3）opgg英雄强度 （4）其他,feature
+[fetch-error] zendesk Automated report: fetch failures were detected for service `zendesk`.,bug
+test_ 2026-04-29T00:46:29Z just for MCT,bug
+[fetch-error] auth0 Automated report: fetch failures were detected for service `auth0`.,bug
+[fetch-error] pandadoc Automated report: fetch failures were detected for service `pandadoc`.,bug
+API analytics tracking Integrate analytics to track API usage patterns. Monitor endpoint performance and user behavior.,feature
+Feature Request Yall should add a dynamic island that dynamically displays system info and what anime your watching. It would mesh really well with the system and the customisation.,feature
+Feature Request I'm a ham radio operator and this is one of the best software programs I've ever tried. It would be very interesting to include the decoding of DMR transmissions. Thanks,feature
+Error en página principal La página no carga correctamente,bug
+[Feature request] mkcert for local domain ### Idea hello can you support mkcert for local domain?,feature
+"Feature Request: Demo Card Suggest including one generic ""demo"" card with the initial installation as done with ST so that it works out of the box.",feature
+[fetch-error] hashicorp Automated report: fetch failures were detected for service `hashicorp`.,bug
+"[Feature Request] Databroker Hi! Would you consider having the option to have it display on databroker, and having the display be your own current key? Would be super handy!",feature
+Question/Feature request Any plan to add RDP sessions?,feature
+Account deletion Implement soft delete for user accounts. Add endpoint for permanent account deletion with confirmation.,feature
+[Feature Request] Options editor In game settings editor So you can for example change the render distance from the launcher or something like that (maybe) with keybinds too,feature
+Host shell differences easily break build command,bug
+Feature request: Captcha The signup form looks easily exploitable without a captcha. I don't feel comfortable leaving it exposed like that... A bot could easily DoS my humble server.,feature
+[fetch-error] cohere Automated report: fetch failures were detected for service `cohere`.,bug
+"feature request i don't know how hard it is to implement tag editing. is that feature on the roadmap somewhere, or not? i love the app already. just curious. thanks, Charlotte",feature
+"Build errors ### Version 1.3.1 ### Country India ### Operating System Windows ### How are you running spoofdpi? using cmd, building it using go ### Description cannot use int(fd) as syscall.Handle",bug
+API documentation Generate OpenAPI/Swagger documentation for all endpoints. Include request/response examples and authentication details.,feature
+[fetch-error] hasura Automated report: fetch failures were detected for service `hasura`.,bug
+Feature Request: Support macOS,feature
+"Feature Request Hide all future releases from missing pages. Aka How to train your dragon (live action), scan shows that 2 and 3 are missing.. number 2 is dated 2027. 3 is not even on the radar yet.",feature
+feature request now we can pass combo clicks using GATT property,feature
+[Feature Request] statistic hope to add a keystoke and mouse action statistics,feature
+[fetch-error] cloudsmith Automated report: fetch failures were detected for service `cloudsmith`.,bug
+JWT token refresh mechanism Add POST /auth/refresh endpoint to generate new access token using refresh token. Implement token rotation for security.,feature
+[Feature Request] Logo change The logo on the taskbar for example. can we make it like more transparent or make it round to be more like the one in the launcher. like see through or just round or smth,feature
+Improve error handling Error handling could be better. Some errors are confusing.,bug
+"Feature request: Toggles It would be neat to be able to select which features are enabled or disabled. The redesigned gallery is very good, but I dislike infinite scrolling.",feature
+"[Feature Request] Hi, add function hide icon in launcher",feature
+Should always error if `R CMD check` errors I.e. there is a bug in the check code.,bug
+Feature Request Add login functionality,feature
+test_ 2026-04-28T23:21:22Z just for MCT,bug
+"Stream error: error decoding response body Регулярно такая ошибка независимо от используемой модели. Что Z.ai, что Claude.",bug
+Export user data Create endpoint for users to export their data in JSON format. Comply with GDPR requirements.,feature
+cx00005 error **can not open by application crash** **Desktop (please complete the following information):** - Windows version: 25h2 - Volume² version: 1.19,bug
+"Feature Request: Stagger Bar I love your add-on, but it lacks the stagger bar that monks have, as well as the special secondary powers that other classes have.",feature
+[fetch-error] fivetran Automated report: fetch failures were detected for service `fivetran`.,bug
+"Feature Request To add JARs to our project, add a JAR manager, and it would be great for downloading JARs.",feature
+[Feature Request] ckan support? I would really like to see ckan support for this mod :D,feature
+[fetch-error] configcat Automated report: fetch failures were detected for service `configcat`.,bug
+"[FEATURE REQUEST] Love the new updates, axe! However, I'm curious if we can make the overview fade out once a window is selected. thats all.",feature
+"Feature Request - Search Option Hi, Can you create an option so that we can search among all the nodes in a mindmap? Thanks",feature
+"Feature Request: Directories Create different directories for notes rather that all in the main list. There are ""Notebooks"" but not sure how this works or used.",feature
+[Feature request] Diffusers support? Do you plan to add support for the Diffusers library?,feature
+NIGHTLY FAILURE: Tests broken 2026-04-29 Contract or E2E tests failed. Check Actions log for details.,bug
+Feature Request: Subscription Groups ... with the option to import groups from pocket tube and subs+groups from newpipe.,feature
+"Definite Integration The value ""pi"" is not recognized by the script.",bug
+[fetch-error] quicknode Automated report: fetch failures were detected for service `quicknode`.,bug
+"[BUG] dataset upload crash Unable to upload the dataset, keeps crashing, not sure why. It's in csv format and it's a small 5kb file",bug
+Health check endpoint Create GET /health endpoint for monitoring. Include database connectivity and service status checks.,feature
+[Feature request] Video Downloader Is it possible to add an option to download videos!?,feature
+Feature Requests & Enhancements: Suggestions for new functionality or improvements to existing tools.,feature
+"Feature request Search in Documentations, currently no search is available",feature
+"JSON rule interpreter — second-pass audit (concurrency, perf, locale, schema strictness) Closed — folded into #211. See that issue for the consolidated audit (items 1–19).",bug
+Registration proxy error 4:51:43 AM [vite] http proxy error: /api/auth/register Error: connect ECONNREFUSED 127.0.0.1:8000 at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16),bug
+Feature Request: Nix Flake A nix flake exporting the termy package for usage on NixOS and Nix-darwin systems. Will contribute one myself this coming week if no one else does,feature
+Feature Request Food for thought https://github.com/givanz/VvvebJs,feature
+"[Feature request] Muting players stops someone from sending any messages, could be temporary or permanent",feature
+"Game crashes after opening ### The game is not opening everytime i open the mod just says ### Engine Error Could not load library client. Try Restarting. If that doesnt work, verify the cache",bug
+Feature Request: relay **Description:** **Request Type:** SimulationComponent,feature
+GHL integration settings UI + tests Add the GoHighLevel backend integration.,feature
+"Feature request (important) Hello. Beautiful app, but unlike Metrolist it doesn't support the Android Auto feature. Damn! 😕",feature
+[fetch-error] launchdarkly Automated report: fetch failures were detected for service `launchdarkly`.,bug
+[Feature Request]: Remote Devices Implement support for pywidevines remote devices,feature
+fuzz: crash in handshake (3cec278) Nightly fuzz run crashed. See run: https://github.com/AevumBond/AevumBond/actions/runs/24951878681,bug
+[FEATURE REQUEST] - Magic Twist ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Magic Twist,feature
+Feature Request Add the option to hide/un-hide portals from the taskbar.,feature
+[Bug] Feature request: Google tasks **Severity:** Medium Hi bubsie - would it be possible to link my Google Tasks to this app? So I don’t have multiple to do lists 😘 --- *Reported via Cleo app*,feature
+test_ 2026-04-29T00:41:21Z just for MCT,bug
+Login page error Unable to login with valid credentials Team members can discuss and fix the issue. @kowsalya-0,bug
+[Feature request] Books add on request,feature
+Feature requests Order of pages under views Folders under views Date and time PDF was generated Historical fields,feature
+Unit tests for authentication Write comprehensive unit tests for all authentication endpoints and services. Achieve 80% code coverage.,feature
+[fetch-error] figma Automated report: fetch failures were detected for service `figma`.,bug
+[Feature Request] ## Summary Add discourse ## Problem ## Proposed solution ## Alternatives considered ## Additional context,feature
+question/feature request Looks promising But it's tied to Claude code only Any plans to make it working with open code? They have similar plugin and events API Thx,feature
+[fetch-error] 1password Automated report: fetch failures were detected for service `1password`.,bug
+"[ Feature Request ] Sélection des chapitres Bonjour , serait-il possible d'ajouter la fonction de sélection des chapitres dans l'interface de lecture ? Merci",feature
+"[Feature request]: silent uninstall ### My idea is Hello, I have multiple computers installed with your Kangaroo software and would appreciate if we could run the uninstaller silently",feature
+Feature Request Thank you for creating this application. Would it be hard to add Email --> SMS forwarding? I realize you can send emails to ##########@vtext.com for example but they are delayed hours.,feature
+Feature request This is a sample feature request issue.,feature
+[FEATURE REQUEST] - Comforting Embrace ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Comforting Embrace,feature
+[fetch-error] infura Automated report: fetch failures were detected for service `infura`.,bug
+feature request Can MercuryGram support plug-in functions? Just like Exteragram.,feature
+Feature request This is a test feature request to trigger the automated response.,feature
+New template for edit pages - pull out common markup - rewrite edit pages to use new template,feature
+[FEATURE REQUEST] - Cadaver Flesh ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Cadaver Flesh,feature
+possible db error enforce_model may set name=None on update causing DB error,bug
+[FEATURE REQUEST] - Dislodge Crystal ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Dislodge Crystal,feature
+test_ 2026-04-28T22:41:24Z just for MCT,bug
+[fetch-error] expo Automated report: fetch failures were detected for service `expo`.,bug
+[fetch-error] mixpanel Automated report: fetch failures were detected for service `mixpanel`.,bug
+Feature Request I would love to be able to look at the screen and easily see today's top and low. The main number is the current temperature.,feature
+Feature request Add more features,feature
+test_ 2026-04-28T22:36:31Z just for MCT,bug
+Feature request First of all thanks for making this cool addon. Could you add a small button on the yt page to show transcription container just like keyboard shortcut does but in form of a icon?,feature
+"Modify fetchPages to return different error on encounter of different errors Errors such as 200002, server maintainance, etc. when encountering unknown error, respond the one present on the website",feature
+Crash-on-android-universal-mhrv_rs When mode is on vpn tune i connect its nice but when click on disconnect it closes the app itself and disconnect,bug
+[REFACTOR] 공통 모듈 적용 ### 💡 리팩터링 대상 및 이유 공통 모듈에 있는 예외 및 응답 값으로 리팩토링합니다. ### 🔍 현재 코드 상태 (문제점) pagely 공통 모듈 미사용중 ### ✅ 체크리스트 (구현할 내용) - [ ] 공통 모듈 사용 ### 🚀 기대 효과 _No response_,feature
+"Fuzzer timeout, crasher 7b7e To repro: ``` bazel test -c opt //xls/fuzzer:run_crasher_test_2026-04-10_7b7e ``` Results: ``` Out of memory (-c opt) or timeout (-c dbg) ```",bug
+"Feature request: --help Show help when running ""grove --help"".",feature
+ERROR EN LOGIN Estamos teniendo errores,bug
+[fetch-error] metabase Automated report: fetch failures were detected for service `metabase`.,bug
+[fetch-error] datadog Automated report: fetch failures were detected for service `datadog`.,bug
+"Feature request (important) ### Problem Description Hello. Beautiful app, but unlike Metrolist it doesn't support the Android Auto feature. Damn! 😕 ### Alternative Solutions Android auto support.",feature
+"Botón refresh En los mensajes (y puede que en canales y miembros) estaría bueno un botón de refresh para recargar los datos y hacerlo un poco más ""a tiempo real"" (si bien realmente no lo es).",feature
+Crash report My game crashes when I try to place a sliding door (blast door) and resize it on my ship.,bug
+Feature request - leaderboard Please could you create some sort of leaderboard? that would be awesome Like a local file or something that you can enter a username for and it can track scores,feature
+[fetch-error] gitlab Automated report: fetch failures were detected for service `gitlab`.,bug
+"(Feature Request) Tera Shards It would be nice to have Tera Shards as an item, it's no stranger than having ""Gold Canari Plush Lv. 2"" as an option ```json User chose not to attach nuzlocke.json ```",feature
+"feature request: AGENTS.md I think in this day and age, a VERY comprehensive AGENTS.md file is mandatory for any serious repo. One where contributors relying on LLMs can make no mistakes.",feature
+[fetch-error] vercel Automated report: fetch failures were detected for service `vercel`.,bug
+[FEATURE REQUEST] - Inflict Suffering ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Inflict Suffering,feature
+"Feature request (mqtt) Hi, would it be possible to add current and peak temperature into the mqtt payload. It would be really useful information to have in home assistant Thanks!",feature
+Error when testing TTS Error when testing TTS --- Reported by <@UAKBPL5D3> in #bug-tracking on 2026-04-25 16:05 UTC Slack: https://ewart-family.slack.com/archives/C0ATRFHF2LC/p1777133110045969,bug
+"[Feature request] - Performance It's little lag when you drag the image around, idk if it's performance issue but anyways. Please fix it, thanks",feature
+Feature Request - EV charging Probably way out of scope but is it possible to add an EV charging with charging Watts as a customisable entity? Tnanks.,feature
+[Feature Request] Screenshot Previews Let us see screenshots of an instance in the info page,feature
+[fetch-error] pinecone Automated report: fetch failures were detected for service `pinecone`.,bug
+"[Feature Request] Mouse interaction This is a great tool, thanks for making it! I'm not sure how big an ask this is, but also being able to select a desktop by mouse would be great :) Thanks!",feature
+api: Rule C.R.U.D Create a rule crud in API. It will create rule in rules directory and depends of `--reload`,feature
+test_ 2026-04-29T00:06:26Z just for MCT,bug
+[fetch-error] rollbar Automated report: fetch failures were detected for service `rollbar`.,bug
+Error Events (total) Users (30d) Level: Error Login failed: https://taatom.sentry.io/share/issue/1209322adf474685801bd3e84026a9c3/,bug
+[Feature Request] Listenarr Support The Listenarr project has come a long way and can fill in a niche of file moving/renaming that ABR lacks. https://github.com/Listenarrs/Listenarr,feature
+"[Feature Request] Rename providers Allow to set custom name for providers for the Upload Pool instead of just ""provider 1, 2, 3 etc...""",feature
+[fetch-error] loom Automated report: fetch failures were detected for service `loom`.,bug
+Feature request This is a sample issue to test the auto-comment automation.,feature
+[Feature Request] Turbulent Dsplacement Hello Baptist I’d also love to see Turbulent Displacement added. I use it quite a bit for creating Stop Motion animations and various types of distortions.,feature
+New feature request Can we get ai genrated shuffle?,feature
+Login error This is a sample bug issue for testing automation.,bug
+[Feature Request] Fast Scroll Could we get a setting where text always scrolls at maximum speed without having to press Circle? that would speed things up a lot,feature
+feature request the add-on is really great and helpful. My feature request: It would be even more helpful if we could see a preview of the colors if we open the color map drop down!,feature
+게시글 작성 API 구현하기 게시글 작성 API를 구현합니다.,feature
+Video Auto-Analyzer in elite mode,feature
+Language server crashes after rejuvenation Can be triggered by editing a file after rejuvenation,bug
+test_ 2026-04-29T00:11:26Z just for MCT,bug
+"feature request for loopRand8 Would you please consider allowing per channel ""TRG output type"" in context menu?",feature
+"feature request block ""mix"" playlists block live streams",feature
+"FEATURE REQUESTED: Trend Prediction Based on current trends, try to detect repos BEFORE they trend (early signal detection).",feature
+Fix login error Test issue to verify that issues labeled 'bug' are NOT automatically closed.,bug
+[fetch-error] sanity Automated report: fetch failures were detected for service `sanity`.,bug
+[FEATURE REQUEST] - Spell Backlash ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Spell Backlash,feature
+Feature request There any opportunity to add nested folders for targets? With a lot of tunnels it would be really nice,feature
+[fetch-error] retool Automated report: fetch failures were detected for service `retool`.,bug
+Feature requests Is it possible to build a termux version? Thank you in advance,feature
+✨ Feature: 홈화면 위젯 개발 ### 📌 개요 홈화면 위젯 개발 ### 📋 작업 항목 (Checklist) - [ ] 2*2 사이즈 위젯 개발 - [ ] 4*2 사이즈 위젯 개발 ### 🔗 참고 자료 _No response_,feature
+"Feature request: Zoom controls Great program, It would be great to ad zoom controls to the tool bar: increase / decrease / page size / window width / window height, etc. Thanks.",feature
+[FEATURE REQUEST] - Shadow Pin ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Shadow Pin,feature
+[Feature Request] 你的作品太棒了！我是一名英语用户，非常喜欢使用这款应用。不过，我希望能增加一项名为“Discord Rich Presence”（Discord 丰富状态）的功能——它能通过连接 Discord 的 API，将应用的使用状态显示在用户的个人资料页面上。这对你的作品在英语社区进行推广将起到极佳的助推作用。,feature
+sesame2spiner crash Specifying 1 point per decade using the default coarsening can cause a crash,bug
+"Optional integration for text chat Should be able to integrate with the text chat plugin optionally, and or implement a default chat system, that maybe gets overridden by the text chat plugin",feature
+[FEATURE REQUEST] - Morphism ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Morphism,feature
+[feature request] Scoreboard We need a scoreboard to see who's best!,feature
+[fetch-error] pagerduty Automated report: fetch failures were detected for service `pagerduty`.,bug
+[FEATURE REQUEST] - Corrupt Enchantment ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Corrupt Enchantment,feature
+[Feature Request] Do you think it's possible to add the transfer of Mob Spawners to another location for convenience and saving the mob in spawners?,feature
+Feature request: use EhTagTranslation Can you use [EhTagTranslation](https://github.com/EhTagTranslation/DatabaseReleases) to show tag tooltip and translation?,feature
+Feature request This is a test issue for the comment auto-bot.,feature
+Feature request Hi Is it possible to add a feature to import the floor plan to the zone configurator for sensor? Thanks,feature
+Two-factor authentication Implement 2FA using TOTP. Add endpoints for enabling disabling and verifying 2FA codes.,feature
+Update user profile Implement PUT /api/profile endpoint allowing users to update their name bio and contact information.,feature
+[FEATURE REQUEST] - Hemorrhaging Blood ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Hemorrhaging Blood,feature
+The country code for ANT - Netherlands Antilles is missing in P1_CNTR,bug
+[fetch-error] plaid Automated report: fetch failures were detected for service `plaid`.,bug
+[fetch-error] sentry Automated report: fetch failures were detected for service `sentry`.,bug
+[Feature Request] Attach snapshot There is no option to attach snapshot from albums/device. Currently it cannot be done at all.,feature
+Daily parser fuzz failed on Wed Apr 29 2026 Run listed here: https://github.com/Demonstrandum/scruff/actions/runs/25085347635,bug
+[feature request] Codex support Impressive work! I'd really appreciate it if Codex support could be added. Please feel free to close this issue once it's supported. Thank you!,feature
+[fetch-error] deno Automated report: fetch failures were detected for service `deno`.,bug
+[FEATURE REQUEST] - Pollute Matrix ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Pollute Matrix,feature
+Feature Request: DESI RVs Search the DESI database for any RVs and add them to the summary file.,feature
+Feature Request: Sort And Edit This todo list works great! But it is missing useful features such as sorting the list as well as editing individual items in the list from the side panel view,feature
+Unable to sign out 502 error code Sign out error its 502 unable to sign out,bug
+[fetch-error] cloudinary Automated report: fetch failures were detected for service `cloudinary`.,bug
+"Feature Request Hi, is it possible to make error codes of the mover available? /mowers/{id}/messages",feature
+[Feature Request] Change map from current local only implementation to OpenLayers -> take map implementation from https://github.com/Elderx/IntelMap,feature
+[fetch-error] courier Automated report: fetch failures were detected for service `courier`.,bug
+[Feature] request 1 Feature description,feature
+"[Feature Request] ### What should we add/change? I hope the UI can support multiple languages, including Chinese ### Extra context (optional) _No response_",feature
+feature request: sqlite support Self-explanatory 😅,feature
+[fetch-error] sendgrid Automated report: fetch failures were detected for service `sendgrid`.,bug
+test_ 2026-04-29T01:46:26Z just for MCT,bug
+[FEATURE REQUEST] - Just Unnerving ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Just Unnerving,feature
+[Feature Request] Multiplayer Support Currently it detects most of the time the deck of the host. Would be nice to have it multiplayer compatible,feature
+"error 1. Paper 1.21.8 + java 21 <img width=""1548"" height=""930"" alt=""Image"" src=""https://github.com/user-attachments/assets/3c102307-0b76-4b25-8654-bbf70f33e7ea"" />",bug
+[Feature Request] Hotkey Hello! Can you add hotkey for enable proxy profile?,feature
+[FEATURE REQUEST] - Crush ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Crush,feature
+[FIX] fix footer on contact page Fix the floating footer on contact page,bug
+Add flow for user to go to past analyses without analyzing again - User should be able to access previous analyses without having to use more credits (analyzing again),bug
+[fetch-error] doppler Automated report: fetch failures were detected for service `doppler`.,bug
+[fetch-error] kong Automated report: fetch failures were detected for service `kong`.,bug
+test_ 2026-04-29T01:11:21Z just for MCT,bug
+[Feature Request] Sword blocking animations?,feature
+[fetch-error] zapier Automated report: fetch failures were detected for service `zapier`.,bug
+Feature requests Take a look at the README.md and see what we need for this app.,feature
+"[Feature request] Add a tile to swap SIM cards in status bar, was panel,, also data usage daily and weekly toggle",feature
+feat: SAML / OIDC汎用プロバイダによるログイン認証基盤 ## 概要 - 追加したい機能: Googleアカウント認証はじめ、Microsoft Entra IDなどによる認証を簡単に設定できるようにする - #70 で対応した実装もOIDCに置き換える ## 要件 - 必要な挙動: - 対象画面 / API: ## 補足 - 参考情報:,feature
+[FEATURE REQUEST] - Patient resilience ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Patient resilience,feature
+"Feature request I would be nice if we could have a pipeline that generates textured, low-poly models smaller than 500Kb",feature
+Feature Request: Dark Mode It really needs a dark mode option :),feature
+[fetch-error] snowflake Automated report: fetch failures were detected for service `snowflake`.,bug
+Dp battle system not tracking damage dealt to charge dp Dp battle system not tracking damage dealt to charge dp Its only tracking the raw baking skill that mom is using.,bug
+[Feature request] NPC sheet A power use tracker and recharge button,feature
+AxiosError Events (total) Users (30d) Level: Error Network Error https://taatom.sentry.io/share/issue/2c0119de736f4ae49a9b05499943d631/,bug
+Logging and monitoring Setup structured logging with correlation IDs. Integrate monitoring for API performance and errors.,feature
+"[Feature request] Heltec LED management Please could you add the white LED behavior management to the web settings, at least possibility to disable it because the led is pissing me off already :)",feature
+test_ 2026-04-28T23:41:24Z just for MCT,bug
+test_ 2026-04-29T01:36:23Z just for MCT,bug
+[fetch-error] aws Automated report: fetch failures were detected for service `aws`.,bug
+v2.0.0 failed to publish to nuget https://github.com/gui-cs/Terminal.Gui/actions/runs/25083592516/job/73494036463,bug
+[Feature Request] Clear Logs A button or/and an api call to clear the current log entries would be neat!,feature
+Feature request Wondering if it would be possible to implement a way to hide apps we don't want to see. Thanks for all the amazing work!,feature
+[fetch-error] liveblocks Automated report: fetch failures were detected for service `liveblocks`.,bug
+[fetch-error] signal Automated report: fetch failures were detected for service `signal`.,bug
+"Controller unit test doesn't check if the controller launched correctly The unit test should check if files were created, and if the expected outputs are created.",bug
+feat(deploy): rollback via mu-deploy CLI (tracks last N image tags) Phase 3.2 — mu-deploy records running image tags. 'mu-deploy rollback pops' flips to previous sha. Simple script.,feature
+Reuse Data and Code **Describe the enhancement** Reuse the data and code for the web scraper programs. Use JSON instead of INI for storing config data.,feature
+Crashed App has frozen. I have tried shutting it down and restarting my iPad and nothing is working,bug
+[FEATURE REQUEST] - Lockjaw ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Lockjaw,feature
+Feature requests Great project! I’d like a few compatibility requests: 1) minimax m2.7 anthropic compatible api or equivalent tool calling; 2) full tool calling with qwen3 coder next.,feature
+Password reset flow Implement forgot password functionality with email verification. Create endpoints for request reset and confirm new password.,feature
+fuzz: crash in handshake (f3a8b3b) Nightly fuzz run crashed. See run: https://github.com/AevumBond/AevumBond/actions/runs/24882051341,bug
+[fetch-error] docker Automated report: fetch failures were detected for service `docker`.,bug
+"Error code: 400 <img width=""1085"" height=""289"" alt=""Image"" src=""https://github.com/user-attachments/assets/9d38e43d-da2d-43a2-93ce-11e6585e87a4"" /> 每次生成skill或者文件的时候 运行到最后都会出现这个问题",bug
+FEATURE REQUEST Openai Responses Support @ai-sdk/openai,feature
+"Feature request Hello I just wish to suggest two little things: 1 - The app could bundle the Magisk module in it. 2 - An option to export the list of selected apps, for backup reasons",feature
+Feature Request: Map Support Please add support to show the map in Home Assistant. Thanks,feature
+"Error How to fix this please <img width=""1059"" height=""696"" alt=""Image"" src=""https://github.com/user-attachments/assets/b04a9aae-d5de-4905-87d3-d1e5957a0778"" />",bug
+"Flexible input - feature request Some form of detection mode for a list of songs, such as a csv import or plaintext song searching. E.g. inputting a /n separated list of songs from another source",feature
+"Feature Request When playing a video, the YouTube icon, search bar, and three-dot menu at the top should disappear to provide a true YouTube-like viewing experience.",feature
+🐛 I dont like it when.... Stuff breaks. **Species:** 🐛 Unknown **Priority:** medium **Environment:** N/A **URL/Route:** http://N/A **Plugin:** N/A **Reporter:** X,bug
+[Feature request] Forbidden Four Would it be possible to have them be obtainable through events/raffle? Maybe make it togglable with an option?,feature
+feature sync request https://github.com/Luke100000/ImmersiveOptimization/issues/21,feature
+correcao na tabela de address corrigir relacionamento entre address e person,bug
+[fetch-error] cursor Automated report: fetch failures were detected for service `cursor`.,bug
+test_ 2026-04-29T00:51:25Z just for MCT,bug
+"Feature Request Hi there, We have an option for a custom artist field. Any chance you could add one for the album field too please? Regards, Mike",feature
+[Feature Request] Smooth animations Add option to turn on animations in the launcher settings which makes the launcher have smooth animations. You set options for different levels of speed.,feature
+"Folder feature request I would love a folder feature were I can put all my work stuff in the ""Work"" folder.",feature
+Feature request This is a test issue for feature label validation.,feature
+test_ 2026-04-28T22:51:19Z just for MCT,bug
+"feat(deploy): delete infra/ from POPS after mu-deploy is operational Phase 2.4 — Remove infra/ansible/, infra/docker-compose.yml, deploy.sh from POPS. All deployment lives in mu-deploy.",feature
+[FEATURE REQUEST] - Corrupted Wound ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Corrupted Wound,feature
+Feature request This is a test issue for the automated comment bot.,feature
+Incorrect display of errors Now on server error client display `JSON parse error at 0: неправильное значение`. We need to display user right errors,bug
+Get_MultipleEntityTypes_Tests_1,bug
+Database connection pooling Configure HikariCP connection pool with optimal settings. Monitor connection usage and leaks.,feature
+"[Feature Request] / History node Add deletion of chat history and deletion of node history (Telemetry, Node Info, Position and more)",feature
+Feature request This is a test feature request to verify the automation,feature
+App crashes when entering negative price Steps: 1. open /admin 2. set price = -5 3. click save Got a 500.,bug
+[fetch-error] flyio Automated report: fetch failures were detected for service `flyio`.,bug
+Change password Create POST /api/profile/password endpoint for authenticated users to change their password. Require current password verification.,feature
+"[Request feature] app cloning Hi, could you add an option to use a duplicate or separate app from the original?",feature
+File upload service Create file upload service with support for multiple storage providers. Implement file validation and cleanup.,feature
+"[Feature Request] Log Deleting Add an option to delete previous log when you open a new instance, if this is alr an option I didn't know",feature
+Notion Property Retrieval Errors Frequent errors or failures when reading Notion database properties.,bug
+[FEATURE REQUEST] - Life Siphon ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Life Siphon,feature
+"Feature request: Tempo tapper Pretty self-explainatory, but I could see myself using this app a ton if the tempo could be tapped in to get the BPM of an already-playing song.",feature
+[fetch-error] intercom Automated report: fetch failures were detected for service `intercom`.,bug
+Feature Request: Additional Icons Could you use the icons from something like [Dashboard Icons](https://dashboardicons.com/) to allow for specific icons for specific services? Why? It could be cool??,feature
+[feature request] nodejs binding ### Describe the feature I once again asking: add nodejs supporting for zenoh,feature
+test_ 2026-04-28T23:56:27Z just for MCT,bug
+Feature request This is a feature request for testing the auto-comment bot.,feature
+[Feature Request] Add Clipboard Module,feature
+Crash on Mac It crashes when I run the command. Please fix.,bug
+"Bug con los nombres del bot en internacionalización Existe un bug que a la hora de mirar el nombre del bot durante la partida y en el historial, solo lo muestra en español.",bug
+"JetBrains AI / Junie support I am unsure what would be involved or if it would be possible, but I'd love to see JetBrains AI / Junie support if it hasn't already been considered.",feature
+Feature request: Dropdown Component Please add a dropdown menu component.,feature
+[fetch-error] upstash Automated report: fetch failures were detected for service `upstash`.,bug
+PerDiemPage.xaml.cs Crash fix Vid öppning av traktamente sidan så crashar applikationen.,bug
+[fetch-error] honeycomb Automated report: fetch failures were detected for service `honeycomb`.,bug
+[Feature Request] 添加 Discord RPC 支持，并使其显示统计数据等信息。,feature
+SafePhone feature request Submitted from SafePhone (app): change the vibe coding name to New Feature,feature
+[FEATURE REQUEST] - Cinderskin ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Cinderskin,feature
+rule: timeframe alert grouping Add timeframe alert grouping like wazuh timeframe: 0 # in seconds timeframe_rules: - rule_x - rule_y - rule_z timeframe_ignore: 0,feature
+Database migration setup Setup database migration system using Flyway or Liquibase. Create initial schema for users and authentication.,feature
+AxiosError Events (total) Users (30d) Level: Error Network Error https://taatom.sentry.io/share/issue/c73330b26fda48118ba264bf1a0f78dd/,bug
+Login errors Only in Englisch and net Exact,bug
+"Feature Request Can you add a notification for when a block is found - in addition to device offline and hashrate drop? The data is in the json as ""foundBlocks""",feature
+IR Lowering Switch statement with no default case fails,bug
+Feature request: Output IP address Is it possible to use the old behaviour to output the IP address via serial port at start? It would be very helpful for configuring the ESP.,feature
+"Verify before address deletion When the user deletes an address in any client (React or Apple), open a modal dialog to confirm the intent before proceeding to actually delete the address.",feature
+[fetch-error] sparkpost Automated report: fetch failures were detected for service `sparkpost`.,bug
+[FEATURE REQUEST] - Possession ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Possession,feature
+Error en login El usuario no puede iniciar sesión correctamente. Se debe revisar la validación de datos y corregir el error.,bug
+[FEATURE REQUEST] - Unending Tears ### Feature Request Checklist - [x] I have searched for existing issues to see if this has already been requested ### Your Story Unending Tears,feature
+test_ 2026-04-29T01:31:28Z just for MCT,bug
+test_ 2026-04-28T23:26:23Z just for MCT,bug
+Error handling Currently the other participant gets notified of a failure but just logs it. It would be better if the packet is resend.,bug
+"Crash do Instagram no macOS Quando estamos navegando por todas as seções do app para macOS por ordem, se passarmos de Podcast para Instagram o app crasha.",bug
+Feature Requests * ST Variants * Title * Routename * Performance through WASM? * Label Subgraph Scrolling * Honestly better label subgraph,feature
+playback error playback error exceptional song can't play even u sign in,bug
